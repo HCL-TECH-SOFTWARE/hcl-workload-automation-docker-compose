@@ -14,6 +14,7 @@ Docker adoption ensures standardization of your workload scheduling environment 
 
 
 ## Supported tags
+- 10.2.9.00.20261203
 - 10.2.8.00.20260727
 
  
@@ -33,7 +34,7 @@ You can access the Dynamic domain manager container image from the Entitled Regi
         
 	docker login -u <your_username> -p <your_entitled_key> hclcr.io
 
-Before you deploy HCL Workload Automation components on Linux on Z, see [Deploying Docker compose on Linux on Z](https://help.hcltechsw.com/workloadautomation/v1028/distr/src_pi/awspizLinuxDeployments.html)
+Before you deploy HCL Workload Automation components on Linux on Z, see [Deploying Docker compose on Linux on Z](https://help.hcltechsw.com/workloadautomation/v1029/distr/src_pi/awspizLinuxDeployments.html)
 
 
 ## Getting Started
@@ -216,7 +217,7 @@ Consider the following example:
 
 For more information, see: 
 
-[Running batch reports from the command line interface](https://help.hcltechsw.com/workloadautomation/v1028/distr/src_ref/awsrgbatchreps.html)
+[Running batch reports from the command line interface](https://help.hcltechsw.com/workloadautomation/v1029/distr/src_ref/awsrgbatchreps.html)
 
 
 ## Supported Docker versions
@@ -239,7 +240,7 @@ For information about troubleshooting processes, refer to the Workload Automatio
 
 
 ## Additional Information
-For additional information about how to use HCL Workload Automation, see the [online](https://help.hcltechsw.com/workloadautomation/v1028/index.html) documentation. For technical issues, search for Workload Scheduler or Workload Automation on [StackOverflow](http://stackoverflow.com/search?q=workload+scheduler).
+For additional information about how to use HCL Workload Automation, see the [online](https://help.hcltechsw.com/workloadautomation/v1029/index.html) documentation. For technical issues, search for Workload Scheduler or Workload Automation on [StackOverflow](http://stackoverflow.com/search?q=workload+scheduler).
 
 
 ## License
